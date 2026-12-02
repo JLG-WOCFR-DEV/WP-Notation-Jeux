@@ -27,6 +27,8 @@ WordPress, PHP, blocs, CSS et JavaScript, avec export WP-CLI.
 
 ## Essayer
 
+L’extension nécessite WordPress 6.3 ou ultérieur et PHP 7.4 ou ultérieur. Elle a été testée jusqu’à WordPress 7.1.
+
 Sur une fiche fictive, ajouter les notes et métadonnées puis comparer leur affichage et l’export. Vérifier la lisibilité lorsque certaines données manquent.
 
 Installer ou copier le dossier du plugin sur un site WordPress de test, puis activer l’extension dans l’administration.

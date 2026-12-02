@@ -132,6 +132,8 @@ programmatiques pour les intégrations avancées.
 
 ## Installation
 
+L’extension nécessite WordPress 6.3 ou ultérieur et PHP 7.4 ou ultérieur. Elle a été testée jusqu’à WordPress 7.1.
+
 1. Téléchargez le plugin et décompressez l'archive
 2. Uploadez le dossier `plugin-notation-jeux` dans `/wp-content/plugins/`
 3. Activez le plugin depuis le menu 'Extensions' de WordPress
